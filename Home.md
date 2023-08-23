@@ -2,9 +2,9 @@
 
 This set of pages is to document computational tools used in the MDL. Right now we have:
  
- * [Some tips](useful-tips) that might be useful for getting started
- * A guide to [setting up Jupyterlab on a GCP VM](gcp-vms)
- * A short guide to [code style](code-style) for Python projects in the lab
+ * [Some tips](Tips-and-Tricks) that might be useful for getting started
+ * A guide to [setting up Jupyterlab on a GCP VM](GCP-VMs)
+ * A short guide to [code style](Code-Style) for Python projects in the lab
 
 ## MDL packages
 
